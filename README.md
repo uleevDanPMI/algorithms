@@ -12,8 +12,3 @@ The project is educational and intended for learning, practice, and interview pr
 Each file contains a single algorithm.  
 File names correspond to the algorithm being implemented.
 
-## Usage
-
-Python:
-```bash
-python binary_search.py
